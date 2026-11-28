@@ -8,7 +8,7 @@ Hai ứng dụng riêng biệt:
 ## Đưa website lên GitHub Pages
 
 1. Tạo repository **Public** trên GitHub.
-2. Upload `index.html`, `anhnen.jpg`, `README.md` và `.gitignore` vào repository. Không upload APK bằng mục Add file: file CHATBOT ICARE vượt giới hạn 100 MiB của Git.
+2. Upload `index.html`, `anhnenthaythe.png`, `README.md` và `.gitignore` vào repository. Không upload APK bằng mục Add file: file CHATBOT ICARE vượt giới hạn 100 MiB của Git.
 3. Vào **Releases → Create a new release**, tạo tag tên chính xác là **`apk`**, chọn nhánh chứa website.
 4. Đính kèm **cả hai file APK với nguyên tên file hiện tại**, rồi bấm **Publish release**. Không chọn chỉ lưu draft.
 5. Vào **Settings → Pages → Build and deployment**, chọn **Deploy from a branch**, chọn nhánh chứa `index.html` (thường là `main`) và thư mục **/ (root)**, rồi Save.
