@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#126854">
+  <title>ICARE — Đồng hành chăm sóc người cao tuổi</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; color: #000; font: 18px/1.7 system-ui, sans-serif; background: #dfdace; }
+    body::before { content: ""; position: fixed; inset: 0; z-index: -1; background: url("anhnen.jpg") center / cover no-repeat; }
+    main { max-width: 1000px; margin: auto; padding: 48px 24px 32px; }
+    .label { color: #000; font-size: 13px; font-weight: 750; letter-spacing: 2px; }
+    h1 { margin: 12px 0; font-size: clamp(30px, 6vw, 44px); line-height: 1.2; }
+    .hero { padding: 28px; margin-bottom: 24px; border: 1px solid rgba(255,255,255,.7); border-radius: 22px; background: transparent; }
+    .intro { color: #000; margin-bottom: 0; max-width: 660px; }
+    .apps { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
+    article { display: flex; flex-direction: column; padding: 28px; border: 1px solid rgba(255,255,255,.7); border-radius: 20px; background: transparent; }
+    .icon { display: grid; place-items: center; width: 52px; height: 52px; border: 1px solid rgba(0,0,0,.25); border-radius: 15px; background: transparent; color: #000; font-size: 24px; font-weight: 700; }
+    h2 { margin: 20px 0 4px; font-size: 23px; }
+    article p { margin: 0 0 24px; color: #000; }
+    .download { display: block; margin-top: auto; padding: 14px 16px; border: 1px solid rgba(0,0,0,.4); border-radius: 10px; background: transparent; color: #000; text-align: center; text-decoration: none; font-weight: 750; }
+    .download:hover { background: transparent; text-decoration: underline; border-color: #000; }
+    .download:focus-visible { outline: 3px solid #d28d15; outline-offset: 4px; }
+    .note { margin-top: 24px; padding: 24px 28px; border: 1px solid rgba(255,255,255,.7); border-radius: 20px; background: transparent; font-size: 17px; }
+    .note h2 { margin: 0 0 16px; }
+    .note h3 { margin: 16px 0 6px; font-size: 19px; }
+    .note ol { padding-left: 26px; margin: 8px 0; }
+    .note li { padding: 4px 0; }
+    .note p { margin: 6px 0; }
+    #setup { color: #000; padding: 16px; background: transparent; border-radius: 12px; }
+    footer { margin-top: 28px; color: #000; font-size: 15px; text-align: center; padding: 12px; background: transparent; border-radius: 12px; }
+    @media (max-width: 580px) { main { padding: 24px 16px; } .apps { grid-template-columns: 1fr; } .hero, article, .note { padding: 22px; } body::before { background-position: 42% center; } }
+    /* Tiêu đề đen, nội dung trắng. */
+    body, .intro, article p, .download, #setup, footer { color: #fff; }
+    h1, h2, h3, .label, .icon { color: #000; }
+  </style>
+</head>
+<body>
+  <main>
+    <header class="hero">
+      <span class="label">ICARE · CHĂM SÓC NGƯỜI CAO TUỔI</span>
+      <h1>Quan tâm mỗi ngày.<br>Gắn kết mọi thế hệ.</h1>
+      <p class="intro">Đồng hành cùng người cao tuổi và gia đình. Chọn ICARE hoặc CHATBOT ICARE để tải về điện thoại Android.</p>
+    </header>
+    <div class="apps">
+      <article>
+        <div class="icon" aria-hidden="true">I</div>
+        <h2>ICARE</h2>
+        <p>Android · APK · 11,7 MiB</p>
+        <a class="download" data-file="app-debug.apk" href="#setup">Tải ICARE</a>
+      </article>
+      <article>
+        <div class="icon" aria-hidden="true">C</div>
+        <h2>CHATBOT ICARE</h2>
+        <p>Android · APK · 181,7 MiB</p>
+        <a class="download" data-file="2969e54f-16d3-4d00-9651-c73d26cab788_ut-nguyen-android-release-build-20261103-160929.apk" href="#setup">Tải CHATBOT ICARE</a>
+      </article>
+    </div>
+    <div class="note">
+      <h2>Hướng dẫn tải và cài đặt</h2>
+      <h3>Điện thoại Android</h3>
+      <ol>
+        <li>Mở trang này bằng Chrome hoặc trình duyệt trên điện thoại.</li>
+        <li>Bấm <strong>Tải ICARE</strong> hoặc <strong>Tải CHATBOT ICARE</strong> ở phía trên và chờ tải xong.</li>
+        <li>Mở mục <strong>Tệp đã tải xuống / Downloads</strong> trong trình duyệt hoặc ứng dụng quản lý tệp, rồi chạm vào file APK vừa tải.</li>
+        <li>Nếu máy yêu cầu, vào <strong>Cài đặt → Cho phép từ nguồn này</strong> cho ứng dụng đang mở file, sau đó quay lại và bấm <strong>Cài đặt</strong>. Tên mục có thể khác nhau tùy điện thoại.</li>
+        <li>Cài xong, bấm <strong>Mở</strong> hoặc tìm biểu tượng ứng dụng trên điện thoại.</li>
+      </ol>
+      <h3>iPhone / iPad (iOS)</h3>
+      <p>Hai bản tải trên trang hiện là file APK dành cho Android. iPhone và iPad không cài được các file này, kể cả khi tải về ứng dụng Tệp.</p>
+      <p>Hiện trang chưa có bản dành cho iOS. Để cài trên iPhone, cần đường dẫn App Store hoặc lời mời TestFlight do nhà phát triển cung cấp.</p>
+      <p><strong>Cần hỗ trợ?</strong> Người cao tuổi có thể nhờ người thân hỗ trợ tải và cài đặt lần đầu.</p>
+    </div>
+    <p id="setup" hidden>Link tải sẽ hoạt động sau khi website được cấu hình repository GitHub và hai file APK được tải lên Releases.</p>
+    <noscript><p>Vui lòng bật JavaScript để hiển thị link tải ứng dụng.</p></noscript>
+    <footer>ICARE &amp; CHATBOT ICARE · Đồng hành cùng người cao tuổi và gia đình</footer>
+  </main>
+  <script>
+    // Nếu dùng tên miền riêng, điền "tai-khoan/ten-repository" tại đây.
+    const GITHUB_REPOSITORY = "";
+    const RELEASE_TAG = "apk";
+    const isGitHubPages = location.hostname.endsWith(".github.io");
+    const owner = location.hostname.slice(0, -".github.io".length);
+    const repo = location.pathname.split("/").filter(Boolean)[0];
+    const repository = GITHUB_REPOSITORY || (isGitHubPages ? `${owner}/${repo && repo !== "index.html" ? repo : owner + ".github.io"}` : "");
+
+    if (repository) {
+      document.querySelectorAll("[data-file]").forEach(link => {
+        link.href = `https://github.com/${repository}/releases/download/${encodeURIComponent(RELEASE_TAG)}/${encodeURIComponent(link.dataset.file)}`;
+      });
+    } else {
+      document.getElementById("setup").hidden = false;
+    }
+  </script>
+</body>
+</html>
